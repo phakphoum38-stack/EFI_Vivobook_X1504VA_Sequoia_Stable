@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+"http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+
+<dict>
+
+<!-- ACPI -->
+<key>ACPI</key>
+<dict>
+    <key>Add</key>
+    <array>
+
+        <dict>
+            <key>Path</key>
+            <string>SSDT-EC-USBX.aml</string>
+            <key>Enabled</key>
+            <true/>
+        </dict>
+
+        <dict>
+            <key>Path</key>
+            <string>SSDT-PLUG.aml</string>
+            <key>Enabled</key>
+            <true/>
+        </dict>
+
+        <dict>
+            <key>Path</key>
+            <string>SSDT-AWAC.aml</string>
+            <key>Enabled</key>
+            <true/>
+        </dict>
+
+        <dict>
+            <key>Path</key>
+            <string>SSDT-PNLF.aml</string>
+            <key>Enabled</key>
+            <true/>
+        </dict>
+
+    </array>
+</dict>
+
+<!-- Booter -->
+<key>Booter</key>
+<dict>
+
+    <key>Quirks</key>
+    <dict>
+
+        <key>AvoidRuntimeDefrag</key>
+        <true/>
+
+        <key>DevirtualiseMmio</key>
+        <true/>
+
+        <key>EnableSafeModeSlide</key>
+        <true/>
+
+        <key>ProtectUefiServices</key>
+        <true/>
+
+        <key>RebuildAppleMemoryMap</key>
+        <true/>
+
+        <key>SyncRuntimePermissions</key>
+        <true/>
+
+    </dict>
+
+</dict>
+
+<!-- DeviceProperties -->
+<key>DeviceProperties</key>
+<dict>
+
+    <key>Add</key>
+    <dict>
+
+        <key>PciRoot(0x0)/Pci(0x2,0x0)</key>
+        <dict>
+
+            <key>AAPL,ig-platform-id</key>
+            <data>AAAAPw==</data>
+
+            <key>framebuffer-patch-enable</key>
+            <data>AQAAAA==</data>
+
+        </dict>
+
+    </dict>
+
+</dict>
+
+<!-- Kernel -->
+<key>Kernel</key>
+<dict>
+
+<key>Add</key>
+<array>
+
+<dict>
+<key>BundlePath</key>
+<string>Lilu.kext</string>
+<key>Enabled</key>
+<true/>
+</dict>
+
+<dict>
+<key>BundlePath</key>
+<string>WhateverGreen.kext</string>
+<key>Enabled</key>
+<true/>
+</dict>
+
+<dict>
+<key>BundlePath</key>
+<string>VirtualSMC.kext</string>
+<key>Enabled</key>
+<true/>
+</dict>
+
+<dict>
+<key>BundlePath</key>
+<string>AppleALC.kext</string>
+<key>Enabled</key>
+<true/>
+</dict>
+
+<dict>
+<key>BundlePath</key>
+<string>NVMeFix.kext</string>
+<key>Enabled</key>
+<true/>
+</dict>
+
+<dict>
+<key>BundlePath</key>
+<string>AirportItlwm.kext</string>
+<key>Enabled</key>
+<true/>
+</dict>
+
+</array>
+
+<!-- Kernel Quirks -->
+
+<key>Quirks</key>
+<dict>
+
+<key>AppleCpuPmCfgLock</key>
+<true/>
+
+<key>AppleXcpmCfgLock</key>
+<true/>
+
+<key>DisableIoMapper</key>
+<true/>
+
+<key>LapicKernelPanic</key>
+<true/>
+
+<key>PanicNoKextDump</key>
+<true/>
+
+<key>PowerTimeoutKernelPanic</key>
+<true/>
+
+<key>ProvideCurrentCpuInfo</key>
+<true/>
+
+<key>XhciPortLimit</key>
+<true/>
+
+</dict>
+
+</dict>
+
+<!-- Misc -->
+<key>Misc</key>
+<dict>
+
+<key>Boot</key>
+<dict>
+
+<key>Timeout</key>
+<integer>5</integer>
+
+<key>PickerMode</key>
+<string>External</string>
+
+</dict>
+
+</dict>
+
+<!-- NVRAM -->
+
+<key>NVRAM</key>
+<dict>
+
+<key>Add</key>
+<dict>
+
+<key>7C436110-AB2A-4BBB-A880-FE41995C9F82</key>
+<dict>
+
+<key>boot-args</key>
+<string>-v keepsyms=1 debug=0x100 igfxvesa -no_compat_check alcid=1</string>
+
+</dict>
+
+</dict>
+
+</dict>
+
+<!-- PlatformInfo -->
+
+<key>PlatformInfo</key>
+<dict>
+
+<key>Generic</key>
+<dict>
+
+<key>SystemProductName</key>
+<string>MacBookPro15,2</string>
+
+</dict>
+
+</dict>
+
+</dict>
+
+</plist>
