@@ -1,1 +1,0 @@
-# EFI_Vivobook_X1504VA_Sequoia_Stable
